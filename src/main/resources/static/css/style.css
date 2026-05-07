@@ -1,0 +1,94 @@
+:root { 
+    --granate: #6b0d1a; 
+    --granate-hover: #4e0912;
+    --cacharela-dark: #1a1a1a; 
+    --fondo-suave: #fdfbfb;
+}
+
+body { 
+    background-color: var(--fondo-suave); 
+    color: var(--cacharela-dark); 
+    padding-top: 80px; 
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+}
+
+/* Navbar: Más fina y elegante */
+.navbar { 
+    background-color: #ffffff !important; 
+    border-bottom: 2px solid var(--granate); 
+    box-shadow: 0 2px 15px rgba(0,0,0,0.05);
+}
+
+.navbar-brand { 
+    color: var(--granate) !important; 
+    letter-spacing: 2px; 
+    font-size: 1.5rem; 
+}
+
+.nav-link { color: var(--cacharela-dark) !important; font-weight: 500; }
+
+/* Hero: Inspiración Sargadelos (Menos es más) */
+.hero { 
+    background: #fff;
+    color: var(--granate);
+    height: 300px; 
+    border-bottom: 1px solid #eee;
+    margin-bottom: 0;
+}
+.hero h1 { 
+    font-size: 3rem; 
+    font-weight: 300; 
+    text-shadow: none; 
+    letter-spacing: 5px;
+    text-transform: uppercase;
+}
+.hero .hero-subtitle { color: #888; letter-spacing: 2px; }
+
+/* Filtros: Estilo minimalista */
+.filter-container { 
+    border: 1px solid #eee; 
+    margin-top: 40px; 
+    background: white !important; 
+    border-radius: 0; 
+}
+
+/* Product Card: Geometría y Limpieza */
+.product-card { 
+    background: white; 
+    border: 1px solid #eee !important; 
+    border-radius: 0 !important; /* Cuadrado como Sargadelos */
+    padding: 0 !important;
+}
+
+.img-container { 
+    height: 320px; 
+    background-color: #f9f9f9; 
+    border-radius: 0;
+}
+
+.product-card:hover { 
+    transform: none; 
+    box-shadow: 0 10px 20px rgba(0,0,0,0.05) !important; 
+}
+
+/* Botones: El toque Granate */
+.btn-black { 
+    background-color: var(--granate) !important; 
+    border-radius: 0 !important; 
+    text-transform: uppercase;
+    font-size: 0.8rem;
+    letter-spacing: 1px;
+}
+
+.btn-black:hover { background-color: var(--granate-hover) !important; }
+
+.btn-outline-black { 
+    border: 1px solid var(--granate) !important; 
+    color: var(--granate) !important; 
+    border-radius: 0 !important; 
+}
+
+.btn-outline-black:hover { background-color: var(--granate) !important; }
+
+/* Footer */
+footer { background-color: var(--granate); padding: 40px 0; }
